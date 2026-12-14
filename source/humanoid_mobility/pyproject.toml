@@ -3,9 +3,9 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "my_locolab_project"
+name = "humanoid_mobility"
 version = "0.1.0"
-description = "External Go2 locomotion tasks for LocoLab"
+description = "External G1 tasks for LocoLab"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "isaaclab",
@@ -15,9 +15,9 @@ dependencies = [
 ]
 
 [project.entry-points."locolab.tasks"]
-my_locolab_project = "my_locolab_project.tasks"
+humanoid_mobility = "humanoid_mobility.tasks"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["my_locolab_project", "my_locolab_project.*"]
+include = ["humanoid_mobility", "humanoid_mobility.*"]
 namespaces = false
